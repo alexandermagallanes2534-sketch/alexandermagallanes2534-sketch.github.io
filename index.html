@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of Alexander Magallanes, an Information Technology student at Florida International University specializing in Cyber Security.">
+    <title>Alexander Magallanes | Cyber Security Student</title>
+    <link rel="icon" type="image/jpeg" href="images/favicon.jpg">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a class="brand" href="#home" aria-label="Alexander Magallanes home">
+                <span class="brand-mark" aria-hidden="true">AM</span>
+                <span>Alexander Magallanes</span>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle" type="button"
+                    aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <div class="nav-links" id="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About Me</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false">
+                Light mode
+            </button>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="hero section" id="home" aria-labelledby="hero-title">
+            <div class="hero-content">
+                <p class="eyebrow">INFORMATION TECHNOLOGY STUDENT</p>
+                <h1 id="hero-title"><span>Alexander Magallanes</span></h1>
+                <h2>Cyber Security Student</h2>
+                <p class="hero-intro">
+                    Hello, my name is Alexander Magallanes. I'm a student at Florida International University
+                    currently pursuing a bachelor's degree in Information Technology specializing in Cyber Security.
+                </p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#contact">Contact Me</a>
+                    <a class="button button-secondary" href="https://github.com/alexandermagallanes2534-sketch"
+                       target="_blank" rel="noopener noreferrer">Visit My GitHub</a>
+                </div>
+            </div>
+            <div class="hero-monogram" aria-hidden="true">AM</div>
+        </section>
+
+        <section class="section" id="about" aria-labelledby="about-title">
+            <div class="section-heading">
+                <p class="eyebrow">A LITTLE ABOUT ME</p>
+                <h2 id="about-title">About Me</h2>
+            </div>
+            <div class="about-content">
+                <p>
+                    I'm currently studying Information Technology at Florida International University,
+                    specializing in Cyber Security. My interest in technology started with simply spending
+                    time on computers and experimenting with the older gaming systems I had. I enjoyed
+                    modifying them, figuring out how things worked, and taking on the challenge of learning
+                    something new.
+                </p>
+                <p>
+                    Outside of school, I enjoy playing guitar, making music, and playing video games. I also
+                    love going to all types of concerts and live shows. These interests give me ways to be
+                    creative and explore things beyond my coursework.
+                </p>
+                <p>
+                    My current goal is to finish my degree and begin a career in the technology industry,
+                    continuing to build my knowledge and gain practical experience along the way.
+                </p>
+            </div>
+        </section>
+
+        <section class="section section-alt" id="skills" aria-labelledby="skills-title">
+            <div class="section-heading">
+                <p class="eyebrow">WHAT I'M LEARNING</p>
+                <h2 id="skills-title">Skills &amp; Technologies</h2>
+                <p class="section-description">
+                    These are the programming languages and tools I have been learning and working with.
+                </p>
+            </div>
+            <div class="table-wrap">
+                <table>
+                    <caption>My current technical skills and areas of study</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Skill</th>
+                            <th scope="col">Area</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Java</td><td>Programming</td></tr>
+                        <tr><td>Python</td><td>Programming</td></tr>
+                        <tr><td>HTML</td><td>Web development</td></tr>
+                        <tr><td>CSS</td><td>Web development and styling</td></tr>
+                        <tr><td>JavaScript</td><td>Web development and interactivity</td></tr>
+                        <tr><td>Git and GitHub</td><td>Version control and code hosting</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section" id="projects" aria-labelledby="projects-title">
+            <div class="section-heading">
+                <p class="eyebrow">EXAMPLE WORK</p>
+                <h2 id="projects-title">Projects</h2>
+                <p class="section-description">
+                    The cards below are sample project ideas included to demonstrate the portfolio layout.
+                    They are examples, not claims of completed personal projects.
+                </p>
+            </div>
+            <div class="project-grid" id="project-gallery" aria-live="polite">
+                <!-- JavaScript adds the sample project cards here. -->
+            </div>
+        </section>
+
+        <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+            <div class="section-heading">
+                <p class="eyebrow">GET IN TOUCH</p>
+                <h2 id="contact-title">Contact Me</h2>
+                <p class="section-description">
+                    Feel free to reach out by email or use the form below.
+                </p>
+            </div>
+
+            <div class="contact-layout">
+                <div class="contact-card">
+                    <h3>Email</h3>
+                    <a href="mailto:alexander.magallanes2534@gmail.com">alexander.magallanes2534@gmail.com</a>
+                    <h3>GitHub</h3>
+                    <a href="https://github.com/alexandermagallanes2534-sketch"
+                       target="_blank" rel="noopener noreferrer">github.com/alexandermagallanes2534-sketch</a>
+                    <p class="small-note">
+                        This is a student portfolio. The sample contact form demonstrates browser-side
+                        validation and does not send or store submissions.
+                    </p>
+                </div>
+
+                <form id="contact-form" class="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" autocomplete="name"
+                               minlength="2" maxlength="60" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email address</label>
+                        <input type="email" id="email" name="email" autocomplete="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Choose a subject</option>
+                            <option value="general">General question</option>
+                            <option value="academic">Academic or project discussion</option>
+                            <option value="professional">Professional opportunity</option>
+                        </select>
+                    </div>
+
+                    <fieldset class="form-group choice-group">
+                        <legend>What is this regarding?</legend>
+                        <label><input type="radio" name="reason" value="question" required> A question</label>
+                        <label><input type="radio" name="reason" value="collaboration"> Collaboration</label>
+                        <label><input type="radio" name="reason" value="other"> Something else</label>
+                    </fieldset>
+
+                    <div class="form-group">
+                        <label for="reply-date">Preferred reply date (optional)</label>
+                        <input type="date" id="reply-date" name="reply-date">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" minlength="10"
+                                  maxlength="1000" required></textarea>
+                    </div>
+
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="copy-confirm" name="copy-confirm">
+                        I understand this demonstration form does not send an email.
+                    </label>
+
+                    <button class="button button-primary form-submit" type="submit">Submit Message</button>
+                    <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© <span id="current-year"></span> Alexander Magallanes</p>
+        <a href="https://github.com/alexandermagallanes2534-sketch"
+           target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+    </footer>
+</body>
+</html>
