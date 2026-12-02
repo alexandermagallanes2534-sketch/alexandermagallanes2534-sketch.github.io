@@ -1,7 +1,8 @@
-// Mobile navigation
+// 1. Mobile navigation
 const menuButton = document.getElementById("menu-toggle");
 const navLinks = document.getElementById("nav-links");
 
+// Closes the mobile navigation menu and resets its accessibility labels.
 function closeMenu() {
     navLinks.classList.remove("active");
     menuButton.setAttribute("aria-expanded", "false");
@@ -25,7 +26,7 @@ document.addEventListener("keydown", function (event) {
     }
 });
 
-// Dark and light theme toggle
+// 2. Dark and light theme toggle
 const themeButton = document.getElementById("theme-toggle");
 themeButton.addEventListener("click", function () {
     const lightModeIsOn = document.body.classList.toggle("light-theme");
@@ -33,7 +34,7 @@ themeButton.addEventListener("click", function () {
     themeButton.setAttribute("aria-pressed", String(lightModeIsOn));
 });
 
-// Sample projects are examples for the portfolio layout, not completed personal work.
+// 3. Sample project data and project gallery
 const projects = [
     {
         title: "Task Manager Application",
@@ -59,6 +60,7 @@ const projects = [
 const projectJSON = JSON.stringify(projects);
 const savedProjects = JSON.parse(projectJSON);
 
+// Creates one project card using information from a project object.
 function createProjectCard(project) {
     const card = document.createElement("article");
     card.className = "project-card";
@@ -84,6 +86,7 @@ function createProjectCard(project) {
     return card;
 }
 
+// Loops through the project list and adds each card to the gallery.
 function displayProjects(projectList) {
     const gallery = document.getElementById("project-gallery");
     gallery.innerHTML = "";
@@ -95,13 +98,14 @@ function displayProjects(projectList) {
 
 displayProjects(savedProjects);
 
-// Contact form validation and feedback. No information is sent to a server.
+// 4. Contact form validation and feedback
 const contactForm = document.getElementById("contact-form");
 const feedback = document.getElementById("form-feedback");
 const nameInput = document.getElementById("name");
 const emailInput = document.getElementById("email");
 const messageInput = document.getElementById("message");
 
+// Checks individual form fields and displays custom validation messages.
 function validateField(field) {
     field.setCustomValidity("");
 
@@ -138,5 +142,5 @@ contactForm.addEventListener("submit", function (event) {
     contactForm.reset();
 });
 
-// Display the current year in the footer.
+// 5. Update the footer year
 document.getElementById("current-year").textContent = new Date().getFullYear();
