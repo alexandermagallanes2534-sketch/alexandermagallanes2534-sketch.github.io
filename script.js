@@ -37,19 +37,19 @@ themeButton.addEventListener("click", function () {
 const projects = [
     {
         title: "Task Manager Application",
-        description: "Sample project concept: a simple task organizer where a user could add tasks, mark them complete, and keep track of upcoming work.",
+        description: "This concept focuses on organizing daily tasks. A user could add tasks, mark them as complete, and review items that still need attention.",
         technologies: "Java",
         category: "Sample Project"
     },
     {
         title: "Weather Dashboard",
-        description: "Sample project concept: a responsive dashboard that could display weather information and organize it in an easy-to-read layout.",
+        description: "This concept presents weather information in a clear dashboard. The layout could organize current conditions and forecast details so they are easy to read on different screen sizes.",
         technologies: "HTML, CSS, JavaScript",
         category: "Sample Project"
     },
     {
         title: "Network Security Analyzer",
-        description: "Sample project concept: a beginner-friendly tool for reviewing example network information and presenting basic security observations.",
+        description: "This concept demonstrates how a beginner-level Python tool could examine sample network information and summarize basic observations that may deserve further review.",
         technologies: "Python",
         category: "Sample Project"
     }
